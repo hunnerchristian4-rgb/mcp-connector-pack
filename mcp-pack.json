@@ -1,0 +1,312 @@
+{
+  "applescript": {
+    "args": [
+      "-y",
+      "@peakmojo/applescript-mcp"
+    ],
+    "command": "npx"
+  },
+  "arxiv": {
+    "args": [
+      "arxiv-mcp-server"
+    ],
+    "command": "uvx"
+  },
+  "aws-docs": {
+    "args": [
+      "awslabs.aws-documentation-mcp-server@latest"
+    ],
+    "command": "uvx"
+  },
+  "azure": {
+    "args": [
+      "-y",
+      "@azure/mcp@latest",
+      "server",
+      "start"
+    ],
+    "command": "npx"
+  },
+  "brave-search": {
+    "args": [
+      "-y",
+      "@brave/brave-search-mcp-server"
+    ],
+    "command": "npx",
+    "env": {
+      "BRAVE_API_KEY": "REPLACE_WITH_KEY"
+    }
+  },
+  "cloudflare-docs": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://docs.mcp.cloudflare.com/mcp"
+    ],
+    "command": "npx"
+  },
+  "cloudflare-workers": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://bindings.mcp.cloudflare.com/mcp"
+    ],
+    "command": "npx"
+  },
+  "context7": {
+    "args": [
+      "-y",
+      "@upstash/context7-mcp"
+    ],
+    "command": "npx"
+  },
+  "discord": {
+    "args": [
+      "-y",
+      "mcp-discord"
+    ],
+    "command": "npx",
+    "env": {
+      "DISCORD_TOKEN": "REPLACE_WITH_TOKEN"
+    }
+  },
+  "docker": {
+    "args": [
+      "mcp-server-docker"
+    ],
+    "command": "uvx"
+  },
+  "everything": {
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-everything"
+    ],
+    "command": "npx"
+  },
+  "exa": {
+    "args": [
+      "-y",
+      "exa-mcp-server"
+    ],
+    "command": "npx",
+    "env": {
+      "EXA_API_KEY": "REPLACE_WITH_KEY"
+    }
+  },
+  "fetch": {
+    "args": [
+      "mcp-server-fetch"
+    ],
+    "command": "uvx"
+  },
+  "figma": {
+    "args": [
+      "-y",
+      "figma-developer-mcp",
+      "--stdio"
+    ],
+    "command": "npx"
+  },
+  "git": {
+    "args": [
+      "mcp-server-git",
+      "--repository",
+      "${HOME}"
+    ],
+    "command": "uvx"
+  },
+  "github": {
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "-e",
+      "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "ghcr.io/github/github-mcp-server"
+    ],
+    "command": "docker",
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "REPLACE_WITH_TOKEN"
+    }
+  },
+  "google-maps": {
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-google-maps"
+    ],
+    "command": "npx",
+    "env": {
+      "GOOGLE_MAPS_API_KEY": "REPLACE_WITH_KEY"
+    }
+  },
+  "home-assistant": {
+    "args": [
+      "hass-mcp"
+    ],
+    "command": "uvx"
+  },
+  "kubernetes": {
+    "args": [
+      "-y",
+      "mcp-server-kubernetes"
+    ],
+    "command": "npx"
+  },
+  "linear": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.linear.app/mcp"
+    ],
+    "command": "npx"
+  },
+  "memory": {
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-memory"
+    ],
+    "command": "npx"
+  },
+  "notion": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.notion.com/mcp"
+    ],
+    "command": "npx"
+  },
+  "obsidian": {
+    "args": [
+      "-y",
+      "mcp-obsidian",
+      "${HOME}/Documents"
+    ],
+    "command": "npx"
+  },
+  "playwright": {
+    "args": [
+      "-y",
+      "@playwright/mcp@latest"
+    ],
+    "command": "npx"
+  },
+  "puppeteer": {
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-puppeteer"
+    ],
+    "command": "npx"
+  },
+  "reddit": {
+    "args": [
+      "mcp-server-reddit"
+    ],
+    "command": "uvx"
+  },
+  "sentry": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.sentry.dev/mcp"
+    ],
+    "command": "npx"
+  },
+  "sequential-thinking": {
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-sequential-thinking"
+    ],
+    "command": "npx"
+  },
+  "spotify": {
+    "args": [
+      "-y",
+      "@marcelmarais/spotify-mcp-server"
+    ],
+    "command": "npx"
+  },
+  "sqlite": {
+    "args": [
+      "mcp-server-sqlite",
+      "--db-path",
+      "${HOME}/claude.db"
+    ],
+    "command": "uvx"
+  },
+  "stripe": {
+    "args": [
+      "-y",
+      "@stripe/mcp",
+      "--tools=all"
+    ],
+    "command": "npx"
+  },
+  "supabase": {
+    "args": [
+      "-y",
+      "@supabase/mcp-server-supabase@latest",
+      "--read-only"
+    ],
+    "command": "npx"
+  },
+  "tavily": {
+    "args": [
+      "-y",
+      "tavily-mcp@latest"
+    ],
+    "command": "npx",
+    "env": {
+      "TAVILY_API_KEY": "REPLACE_WITH_KEY"
+    }
+  },
+  "terraform": {
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "hashicorp/terraform-mcp-server"
+    ],
+    "command": "docker"
+  },
+  "time": {
+    "args": [
+      "mcp-server-time"
+    ],
+    "command": "uvx"
+  },
+  "vercel": {
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.vercel.com"
+    ],
+    "command": "npx"
+  },
+  "wikipedia": {
+    "args": [
+      "wikipedia-mcp"
+    ],
+    "command": "uvx"
+  },
+  "youtube-transcript": {
+    "args": [
+      "-y",
+      "@sinco-lab/mcp-youtube-transcript"
+    ],
+    "command": "npx"
+  },
+  "profrank": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "profrank-mcp"
+    ]
+  },
+  "public-records": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "public-records-mcp"
+    ]
+  }
+}
